@@ -1,0 +1,22 @@
+{
+    "announced_on_official_channel": true,
+    "deadline_hours_left": 24,
+    "entrants_estimate": 2000,
+    "entry_fee_usd": 0,
+    "entry_minutes": 15,
+    "entry_tasks_count": 6,
+    "giveaway_name": "New DEX Launch Raffle",
+    "official_account_verified": true,
+    "organizer": "Example DEX (official account)",
+    "organizer_followers": 20000,
+    "past_payouts_verified": false,
+    "payout_method_known": true,
+    "prize_usd": 1000,
+    "requires_deposit": false,
+    "requires_kyc": false,
+    "requires_seed_phrase": false,
+    "requires_signing": false,
+    "requires_wallet_connect": true,
+    "winner_selection_transparent": false,
+    "winners_count": 10
+}

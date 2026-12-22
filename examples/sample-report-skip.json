@@ -1,0 +1,27 @@
+{
+  "giveaway_name": "50,000 USDT Mega Giveaway (DM invite)",
+  "organizer": "Unknown lookalike account",
+  "score": 11,
+  "verdict": "SKIP",
+  "hard_blockers": [
+    "asks for a seed phrase or private key to enter",
+    "requires a deposit to enter or to claim",
+    "requires signing a transaction/message just to enter",
+    "source is unverifiable: account not verified and not announced on an official channel"
+  ],
+  "components": {
+    "source_legitimacy": 0,
+    "prize_realism": 10,
+    "entry_cost": 0,
+    "transparency": 1
+  },
+  "prize_per_winner_usd": 50000.0,
+  "prize_per_follower_usd": 62.5,
+  "expected_value_usd": null,
+  "expected_value_per_hour_usd": null,
+  "notes": [
+    "KYC required: only worth it for a large, verified prize",
+    "prize is large relative to organizer audience: classic bait shape",
+    "winner selection method not stated: winners may never be announced"
+  ]
+}

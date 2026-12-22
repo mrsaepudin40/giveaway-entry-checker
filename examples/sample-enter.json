@@ -1,0 +1,22 @@
+{
+    "announced_on_official_channel": true,
+    "deadline_hours_left": 72,
+    "entrants_estimate": 5000,
+    "entry_fee_usd": 0,
+    "entry_minutes": 5,
+    "entry_tasks_count": 3,
+    "giveaway_name": "Example Exchange 5th Anniversary Draw",
+    "official_account_verified": true,
+    "organizer": "Example Exchange (official account)",
+    "organizer_followers": 200000,
+    "past_payouts_verified": true,
+    "payout_method_known": true,
+    "prize_usd": 500,
+    "requires_deposit": false,
+    "requires_kyc": false,
+    "requires_seed_phrase": false,
+    "requires_signing": false,
+    "requires_wallet_connect": false,
+    "winner_selection_transparent": true,
+    "winners_count": 5
+}

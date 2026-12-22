@@ -1,0 +1,18 @@
+{
+  "giveaway_name": "Example Exchange 5th Anniversary Draw",
+  "organizer": "Example Exchange (official account)",
+  "score": 100,
+  "verdict": "ENTER",
+  "hard_blockers": [],
+  "components": {
+    "source_legitimacy": 30,
+    "prize_realism": 25,
+    "entry_cost": 25,
+    "transparency": 20
+  },
+  "prize_per_winner_usd": 100.0,
+  "prize_per_follower_usd": 0.0025,
+  "expected_value_usd": 0.1,
+  "expected_value_per_hour_usd": 1.2,
+  "notes": []
+}

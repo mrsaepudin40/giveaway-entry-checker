@@ -1,0 +1,22 @@
+{
+    "announced_on_official_channel": false,
+    "deadline_hours_left": 6,
+    "entrants_estimate": null,
+    "entry_fee_usd": 0,
+    "entry_minutes": 45,
+    "entry_tasks_count": 12,
+    "giveaway_name": "50,000 USDT Mega Giveaway (DM invite)",
+    "official_account_verified": false,
+    "organizer": "Unknown lookalike account",
+    "organizer_followers": 800,
+    "past_payouts_verified": false,
+    "payout_method_known": false,
+    "prize_usd": 50000,
+    "requires_deposit": true,
+    "requires_kyc": true,
+    "requires_seed_phrase": true,
+    "requires_signing": true,
+    "requires_wallet_connect": true,
+    "winner_selection_transparent": false,
+    "winners_count": 1
+}

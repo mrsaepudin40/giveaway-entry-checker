@@ -1,0 +1,21 @@
+{
+  "giveaway_name": "New DEX Launch Raffle",
+  "organizer": "Example DEX (official account)",
+  "score": 68,
+  "verdict": "ENTER WITH CARE",
+  "hard_blockers": [],
+  "components": {
+    "source_legitimacy": 22,
+    "prize_realism": 22,
+    "entry_cost": 14,
+    "transparency": 10
+  },
+  "prize_per_winner_usd": 100.0,
+  "prize_per_follower_usd": 0.05,
+  "expected_value_usd": 0.5,
+  "expected_value_per_hour_usd": 2.0,
+  "notes": [
+    "wallet connect without signing: use a burner/empty wallet",
+    "winner selection method not stated: winners may never be announced"
+  ]
+}
